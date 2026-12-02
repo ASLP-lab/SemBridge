@@ -39,7 +39,7 @@ The unified model supports **text-to-speech**, **note-conditioned singing**, and
 <a id="news"></a>
 
 ## 📣 News
-
+- 🎉 **[2026-12]**: SemBridge has been accepted to the AAAI 2027 Main Technical Track!
 - **[2026-10]**: Released the [inference code](https://github.com/ASLP-lab/SemBridge) and [model checkpoints](https://huggingface.co/ASLP-lab/SemBridge).
 - **[2026-08]**: Released the [arXiv paper](https://arxiv.org/pdf/2608.07462).
 
